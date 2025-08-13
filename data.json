@@ -1,0 +1,73 @@
+{
+  "name": "John Doe",
+  "title": "CEO",
+  "children": [
+    {
+      "name": "Sarah Smith",
+      "title": "CTO",
+      "children": [
+        {
+          "name": "Mike Lee",
+          "title": "Lead Developer",
+          "children": [
+            { "name": "Jake Hill", "title": "Frontend Dev" },
+            { "name": "Linda Perez", "title": "Backend Dev" },
+            { "name": "Oscar Grant", "title": "Fullstack Dev" }
+          ]
+        },
+        {
+          "name": "Emily Davis",
+          "title": "QA Manager",
+          "children": [
+            { "name": "Sophie Turner", "title": "QA Engineer" },
+            { "name": "Henry Adams", "title": "Automation Engineer" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "David Brown",
+      "title": "CFO",
+      "children": [
+        {
+          "name": "Sophia Wilson",
+          "title": "Accountant",
+          "children": [
+            { "name": "Ethan Reed", "title": "Junior Accountant" },
+            { "name": "Isabella Green", "title": "Accounts Assistant" }
+          ]
+        },
+        {
+          "name": "James Taylor",
+          "title": "Financial Analyst",
+          "children": [
+            { "name": "Olivia White", "title": "Data Analyst" },
+            { "name": "Liam Harris", "title": "Risk Analyst" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Karen Moore",
+      "title": "COO",
+      "children": [
+        {
+          "name": "Robert King",
+          "title": "Operations Manager",
+          "children": [
+            { "name": "Ella Scott", "title": "Logistics Coordinator" },
+            { "name": "Mason Hall", "title": "Procurement Officer" }
+          ]
+        },
+        {
+          "name": "Nancy Allen",
+          "title": "HR Manager",
+          "children": [
+            { "name": "Grace Young", "title": "Recruiter" },
+            { "name": "Jacob Martinez", "title": "HR Assistant" }
+          ]
+        }
+      ]
+    }
+  ]
+}
